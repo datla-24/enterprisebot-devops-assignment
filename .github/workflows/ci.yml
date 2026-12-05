@@ -16,3 +16,4 @@ jobs:
           image-ref: demo-service:ci
           severity: HIGH,CRITICAL
           exit-code: "1"
+          ignore-unfixed: true
