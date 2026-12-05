@@ -11,7 +11,7 @@ jobs:
       - name: Build image
         run: docker build -t demo-service:ci service/
       - name: Trivy scan (fail on HIGH/CRITICAL)
-        uses: aquasecurity/trivy-action@0.28.0
+        uses: aquasecurity/trivy-action@v0.33.1
         with:
           image-ref: demo-service:ci
           severity: HIGH,CRITICAL
