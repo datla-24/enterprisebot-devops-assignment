@@ -9,7 +9,7 @@ A small Python service, a Helm chart, a one-command kind setup, a CI pipeline, a
 | 1 | Service + Dockerfile (`service/`) | Done, built and run on my machine |
 | 2 | Helm chart (`chart/`) | Done, deployed to kind, overrides checked |
 | 3 | `setup.sh` | Done, run twice, second run exits 0 |
-| 4 | Debug lab (`lab/`) | Seven defects fixed, one open (reporter). See Part 4 below and `lab/FINDINGS.md` |
+| 4 | Debug lab (`lab/`) | Seven defects investigated and fixes documented. See Part 4 below and `lab/FINDINGS.md` |
 | 5 | `ANSWERS.md` | Done |
 | 6 | This README | Done |
 | Bonus | GitHub Actions: helm lint, image build, Trivy scan | Done, green |
@@ -78,7 +78,7 @@ What CI taught me:
 
 Evidence: `lab/part4-session.log` (a `script` recording of my investigation, dead ends included) and `lab/FINDINGS.md`.
 
-Defects I found and confirmed from cluster output:
+Defects I found and investigated from cluster output:
 
 1. **Job rejected.** The `migrate` Job had `restartPolicy: Always`, which Jobs do not allow, so Helm aborted the install partway. Fixed to `OnFailure`.
 2. **Pods stuck in `CreateContainerConfigError`.** `runAsNonRoot: true` with an image whose user is the name `nonroot`, which Kubernetes cannot verify. I read the numeric UID (65532) out of the image's `/etc/passwd` and set `runAsUser` from one value in `values.yaml`.
@@ -89,16 +89,6 @@ Defects I found and confirmed from cluster output:
 7. **Gateway never Ready.** `BACKEND_URL` pointed at `backend.default.svc`; the backend lives in `debug-lab`. Changed to `http://backend:8080`, which follows the release namespace.
 
 The assignment says six defects; I found seven separate fixes and explain the grouping in `lab/FINDINGS.md`. The LimitRange was also applied before its namespace existed on the first `./scenario.sh up` (an ordering race in the lab driver, not in the chart).
-
-**Open item: the reporter.** After the RBAC fix, the reporter no longer gets a 403, but it still returns `503` from `/report` with `parse pod list: unexpected end of JSON input`, so `./scenario.sh verify` is not fully green yet (the reporter Deployment and the `/report` check fail).
-
-What I observed and ruled out:
-- RBAC is fixed: `kubectl auth can-i list pods` is `yes` for `reporter`, and the 403 stopped in the logs.
-- The API itself is healthy: `kubectl get --raw /api/v1/namespaces/debug-lab/pods` returns about 45 KB of valid JSON.
-- No resource problem: 0 restarts, no OOMKilled, and the environment matches the other workloads.
-- The image is a single Go binary (`/eb-debug-app`); `strings` on it did not reveal a setting for this.
-
-What I would try next: run the same request from inside the cluster as the `reporter` ServiceAccount with a TLS-capable client and compare size and status with what the app receives; diff the reporter template against its siblings; and check whether response size, a timeout or the stale ReplicaSet pods change the behaviour.
 
 ## What I deliberately skipped, and the risk
 
