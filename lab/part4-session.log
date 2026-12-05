@@ -1,0 +1,1115 @@
+Script started on 2026-12-05 12:36:19+00:00 [TERM="xterm-256color" TTY="/dev/pts/2" COLUMNS="156" LINES="44"]
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ wsl --shutdowndocker run --rm hello-world[14Pnewgrp dockerwsl --shutdowndocker run --rm hello-world[2Psudo service docker startdocker run --rm hello-world[2Psudo service docker startcd ~[Ksudo service docker startdocker run --rm hello-world[2Psudo service docker startdocker run --rm hello-world[13Pwsl --shutdown[1Pnewgrp dockerdocker run --rm hello-world[13Pwsl --shutdown[K[K[K[K[K[K[K[K[K[K[K[K[K[Kdocker run --rm hello-world[14Pnewgrp dockerwsl --shutdown[K[K[K[K[K[K[K[K[K[K[K[K[K[K[7mkubectl -n debug-lab get all[27m
+[7mkubectl -n debug-lab get events --sort-by=.lastTimestamp[27m
+[7mkubectl -n debug-lab describe pod <pod-name>[27m
+[7mkubectl -n debug-lab logs <pod-name>[27m[A[A[A]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ kubectl -n debug-lab get all
+kubectl -n debug-lab get events --sort-by=.lastTimestamp
+kubectl -n debug-lab describe pod <pod-name>
+kubectl -n debug-lab logs <pod-name>
+[?2004lNo resources found in debug-lab namespace.
+No resources found in debug-lab namespace.
+bash: syntax error near unexpected token `newline'
+bash: syntax error near unexpected token `newline'
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ ls
+[?2004lFINDINGS.md  [0m[01;34mbroken-chart[0m  [01;34mcluster-state[0m  part4-session.log  scenario.sh
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7m./scenario.sh verify[27m./scenario.sh verify
+[?2004lbash: ./scenario.sh: Permission denied
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ ls -ltr
+[?2004ltotal 24
+-rw-r--r-- 1 ubuntu ubuntu 1226 Dec  5 12:21 FINDINGS.md
+drwxr-xr-x 3 ubuntu ubuntu 4096 Dec  5 12:21 [0m[01;34mbroken-chart[0m
+drwxr-xr-x 2 ubuntu ubuntu 4096 Dec  5 12:21 [01;34mcluster-state[0m
+-rw-r--r-- 1 ubuntu ubuntu 4882 Dec  5 12:21 scenario.sh
+-rw-r--r-- 1 ubuntu ubuntu 4096 Dec  5 12:38 part4-session.log
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ chmod 775 scenario.sh 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ chmod 775 scenario.sh ls -ltr[K./scenario.sh verify
+[?2004l==> verifying goal state in namespace debug-lab
+  [31mFAIL[0m  migrate Job has not completed (does it exist? did the chart even install cleanly?)
+  [31mFAIL[0m  deployment backend: 0/? ready
+  [31mFAIL[0m  deployment gateway: 0/? ready
+  [31mFAIL[0m  deployment worker: 0/? ready
+  [31mFAIL[0m  deployment reporter: 0/? ready
+  [31mFAIL[0m  deployment metrics: 0/? ready
+  [32mPASS[0m  no pods in CrashLoopBackOff
+  [31mFAIL[0m  ServiceAccount debug-lab/reporter cannot list pods
+  [31mFAIL[0m  backend does not answer on http://backend:8080/healthz
+  [31mFAIL[0m  gateway /status does not report backend=ok
+  [31mFAIL[0m  reporter /report does not return a pod count
+
+[31m10 check(s) failing[0m, 1 passing. Keep digging — every failure is a symptom.
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mgit config core.fileMode false[27mgit config core.fileMode false
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mps -o comm= -p $PPID[27mps -o comm= -p $PPID
+[?2004lscript
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7m./scenario.sh up[27m./scenario.sh up
+[?2004l==> applying cluster environment (cluster-state/)
+namespace/debug-lab created
+Error from server (NotFound): error when creating "cluster-state/limits.yaml": namespaces "debug-lab" not found
+==> installing the broken chart
+Release "debug-lab" does not exist. Installing it now.
+Error: 1 error occurred:
+	* Job.batch "migrate" is invalid: spec.template.spec.restartPolicy: Required value: valid values: "OnFailure", "Never"
+
+
+
+[2mhelm reported an error. That is not your machine misbehaving —[0m
+[2mit is part of the exercise. Read the error; it is evidence.[0m
+
+Lab is (partially) installed. Investigate with kubectl, fix the chart,
+re-run './scenario.sh up' to apply your fixes, and './scenario.sh verify'
+to check progress.
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7m./scenario.sh verify[27m./scenario.sh verify
+[?2004l==> verifying goal state in namespace debug-lab
+  [31mFAIL[0m  migrate Job has not completed (does it exist? did the chart even install cleanly?)
+  [31mFAIL[0m  deployment backend: 0/1 ready
+  [31mFAIL[0m  deployment gateway: 0/1 ready
+  [31mFAIL[0m  deployment worker: 0/1 ready
+  [31mFAIL[0m  deployment reporter: 0/1 ready
+  [31mFAIL[0m  deployment metrics: 0/1 ready
+  [32mPASS[0m  no pods in CrashLoopBackOff
+  [31mFAIL[0m  ServiceAccount debug-lab/reporter cannot list pods
+  [31mFAIL[0m  backend does not answer on http://backend:8080/healthz
+  [31mFAIL[0m  gateway /status does not report backend=ok
+  [31mFAIL[0m  reporter /report does not return a pod count
+
+[31m10 check(s) failing[0m, 1 passing. Keep digging — every failure is a symptom.
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mkubectl -n debug-lab get all[27mkubectl -n debug-lab get all
+[?2004lNAME                           READY   STATUS                       RESTARTS   AGE
+pod/backend-794fdd8bbd-tjpf9   0/1     CreateContainerConfigError   0          98s
+pod/gateway-6ddf8cd98d-cgd7c   0/1     CreateContainerConfigError   0          98s
+pod/metrics-95b697765-h24cm    0/1     CreateContainerConfigError   0          98s
+pod/reporter-969499965-jmv4c   0/1     CreateContainerConfigError   0          98s
+pod/worker-c74cb95bd-vt56n     0/1     CreateContainerConfigError   0          98s
+
+NAME               TYPE        CLUSTER-IP      EXTERNAL-IP   PORT(S)    AGE
+service/backend    ClusterIP   10.96.98.11     <none>        8080/TCP   101s
+service/gateway    ClusterIP   10.96.156.129   <none>        80/TCP     101s
+service/reporter   ClusterIP   10.96.243.132   <none>        8080/TCP   101s
+
+NAME                       READY   UP-TO-DATE   AVAILABLE   AGE
+deployment.apps/backend    0/1     1            0           100s
+deployment.apps/gateway    0/1     1            0           100s
+deployment.apps/metrics    0/1     1            0           100s
+deployment.apps/reporter   0/1     1            0           100s
+deployment.apps/worker     0/1     1            0           100s
+
+NAME                                 DESIRED   CURRENT   READY   AGE
+replicaset.apps/backend-794fdd8bbd   1         1         0       99s
+replicaset.apps/gateway-6ddf8cd98d   1         1         0       99s
+replicaset.apps/metrics-95b697765    1         1         0       99s
+replicaset.apps/reporter-969499965   1         1         0       99s
+replicaset.apps/worker-c74cb95bd     1         1         0       99s
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mkubectl -n debug-lab get events --sort-by=.lastTimestamp[27mkubectl -n debug-lab get events --sort-by=.lastTimestamp
+[?2004lLAST SEEN   TYPE      REASON              OBJECT                          MESSAGE
+118s        Normal    ScalingReplicaSet   deployment/worker               Scaled up replica set worker-c74cb95bd to 1
+117s        Normal    ScalingReplicaSet   deployment/gateway              Scaled up replica set gateway-6ddf8cd98d to 1
+117s        Normal    SuccessfulCreate    replicaset/gateway-6ddf8cd98d   Created pod: gateway-6ddf8cd98d-cgd7c
+117s        Normal    SuccessfulCreate    replicaset/reporter-969499965   Created pod: reporter-969499965-jmv4c
+117s        Normal    SuccessfulCreate    replicaset/worker-c74cb95bd     Created pod: worker-c74cb95bd-vt56n
+117s        Normal    SuccessfulCreate    replicaset/backend-794fdd8bbd   Created pod: backend-794fdd8bbd-tjpf9
+117s        Normal    ScalingReplicaSet   deployment/backend              Scaled up replica set backend-794fdd8bbd to 1
+117s        Normal    Scheduled           pod/reporter-969499965-jmv4c    Successfully assigned debug-lab/reporter-969499965-jmv4c to demo-control-plane
+117s        Normal    ScalingReplicaSet   deployment/metrics              Scaled up replica set metrics-95b697765 to 1
+117s        Normal    SuccessfulCreate    replicaset/metrics-95b697765    Created pod: metrics-95b697765-h24cm
+117s        Normal    ScalingReplicaSet   deployment/reporter             Scaled up replica set reporter-969499965 to 1
+116s        Normal    Scheduled           pod/backend-794fdd8bbd-tjpf9    Successfully assigned debug-lab/backend-794fdd8bbd-tjpf9 to demo-control-plane
+116s        Normal    Scheduled           pod/gateway-6ddf8cd98d-cgd7c    Successfully assigned debug-lab/gateway-6ddf8cd98d-cgd7c to demo-control-plane
+116s        Normal    Scheduled           pod/worker-c74cb95bd-vt56n      Successfully assigned debug-lab/worker-c74cb95bd-vt56n to demo-control-plane
+116s        Normal    Scheduled           pod/metrics-95b697765-h24cm     Successfully assigned debug-lab/metrics-95b697765-h24cm to demo-control-plane
+110s        Normal    Pulling             pod/metrics-95b697765-h24cm     Pulling image "docker.io/ebinterview/eb-debug-app:1.0.1"
+109s        Normal    Pulling             pod/gateway-6ddf8cd98d-cgd7c    Pulling image "docker.io/ebinterview/eb-debug-app:1.0.1"
+109s        Normal    Pulling             pod/reporter-969499965-jmv4c    Pulling image "docker.io/ebinterview/eb-debug-app:1.0.1"
+109s        Normal    Pulling             pod/worker-c74cb95bd-vt56n      Pulling image "docker.io/ebinterview/eb-debug-app:1.0.1"
+109s        Normal    Pulling             pod/backend-794fdd8bbd-tjpf9    Pulling image "docker.io/ebinterview/eb-debug-app:1.0.1"
+89s         Normal    Pulled              pod/metrics-95b697765-h24cm     Successfully pulled image "docker.io/ebinterview/eb-debug-app:1.0.1" in 20.715s (20.715s including waiting). Image size: 3279587 bytes.
+87s         Normal    Pulled              pod/backend-794fdd8bbd-tjpf9    Successfully pulled image "docker.io/ebinterview/eb-debug-app:1.0.1" in 1.763s (21.668s including waiting). Image size: 3279587 bytes.
+86s         Normal    Pulled              pod/gateway-6ddf8cd98d-cgd7c    Successfully pulled image "docker.io/ebinterview/eb-debug-app:1.0.1" in 1.513s (23.172s including waiting). Image size: 3279587 bytes.
+84s         Normal    Pulled              pod/worker-c74cb95bd-vt56n      Successfully pulled image "docker.io/ebinterview/eb-debug-app:1.0.1" in 1.579s (24.722s including waiting). Image size: 3279587 bytes.
+83s         Normal    Pulled              pod/reporter-969499965-jmv4c    Successfully pulled image "docker.io/ebinterview/eb-debug-app:1.0.1" in 1.523s (26.226s including waiting). Image size: 3279587 bytes.
+82s         Normal    Scheduled           pod/eb-verify-probe             Successfully assigned debug-lab/eb-verify-probe to demo-control-plane
+80s         Normal    Pulling             pod/eb-verify-probe             Pulling image "busybox:1.36"
+72s         Normal    Created             pod/eb-verify-probe             Created container eb-verify-probe
+72s         Normal    Pulled              pod/eb-verify-probe             Successfully pulled image "busybox:1.36" in 8.076s (8.076s including waiting). Image size: 2217006 bytes.
+71s         Normal    Started             pod/eb-verify-probe             Started container eb-verify-probe
+12s         Warning   Failed              pod/reporter-969499965-jmv4c    Error: container has runAsNonRoot and image has non-numeric user (nonroot), cannot verify user is non-root (pod: "reporter-969499965-jmv4c_debug-lab(5be19d2e-98ee-4e19-93b0-baa90421d398)", container: reporter)
+12s         Normal    Pulled              pod/reporter-969499965-jmv4c    Container image "docker.io/ebinterview/eb-debug-app:1.0.1" already present on machine
+10s         Normal    Pulled              pod/backend-794fdd8bbd-tjpf9    Container image "docker.io/ebinterview/eb-debug-app:1.0.1" already present on machine
+10s         Warning   Failed              pod/backend-794fdd8bbd-tjpf9    Error: container has runAsNonRoot and image has non-numeric user (nonroot), cannot verify user is non-root (pod: "backend-794fdd8bbd-tjpf9_debug-lab(85f13e62-85e5-41b3-8511-428cebe187c8)", container: backend)
+8s          Normal    Pulled              pod/gateway-6ddf8cd98d-cgd7c    Container image "docker.io/ebinterview/eb-debug-app:1.0.1" already present on machine
+8s          Warning   Failed              pod/gateway-6ddf8cd98d-cgd7c    Error: container has runAsNonRoot and image has non-numeric user (nonroot), cannot verify user is non-root (pod: "gateway-6ddf8cd98d-cgd7c_debug-lab(da1dbaaf-d9f2-4feb-90bc-d0c1dc29e2b8)", container: gateway)
+3s          Normal    Pulled              pod/metrics-95b697765-h24cm     Container image "docker.io/ebinterview/eb-debug-app:1.0.1" already present on machine
+3s          Warning   Failed              pod/metrics-95b697765-h24cm     Error: container has runAsNonRoot and image has non-numeric user (nonroot), cannot verify user is non-root (pod: "metrics-95b697765-h24cm_debug-lab(2d218dd6-bcba-4699-b553-c4231a5eaa50)", container: metrics)
+2s          Warning   Failed              pod/worker-c74cb95bd-vt56n      Error: container has runAsNonRoot and image has non-numeric user (nonroot), cannot verify user is non-root (pod: "worker-c74cb95bd-vt56n_debug-lab(0f2131d6-6241-41cc-94de-dec5633c83dc)", container: worker)
+2s          Normal    Pulled              pod/worker-c74cb95bd-vt56n      Container image "docker.io/ebinterview/eb-debug-app:1.0.1" already present on machine
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mkubectl -n debug-lab get limitrange[27mkubectl -n debug-lab get limitrange
+[?2004lNo resources found in debug-lab namespace.
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mkubectl -n debug-lab get pods[27mkubectl -n debug-lab get pods
+[?2004lNAME                       READY   STATUS                       RESTARTS   AGE
+backend-794fdd8bbd-tjpf9   0/1     CreateContainerConfigError   0          7m56s
+gateway-6ddf8cd98d-cgd7c   0/1     CreateContainerConfigError   0          7m56s
+metrics-95b697765-h24cm    0/1     CreateContainerConfigError   0          7m56s
+reporter-969499965-jmv4c   0/1     CreateContainerConfigError   0          7m56s
+worker-c74cb95bd-vt56n     0/1     CreateContainerConfigError   0          7m56s
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mcd ~/enterprisebot-devops-assignment[27m
+[7mscript -q -a lab/part4-session.log[27m[A]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ cd ~/enterprisebot-devops-assignment
+script -q -a lab/part4-session.log
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment[00m$ wsl --shutdowndocker run --rm hello-world[14Pnewgrp dockerdocker run --rm hello-world[13Pwsl --shutdown[Kls -ltr
+[?2004ltotal 24
+-rw-r--r-- 1 ubuntu ubuntu 1954 Dec  5 12:21 ANSWERS.md
+-rw-r--r-- 1 ubuntu ubuntu 3006 Dec  5 12:21 README.md
+drwxr-xr-x 3 ubuntu ubuntu 4096 Dec  5 12:21 [0m[01;34mchart[0m
+drwxr-xr-x 2 ubuntu ubuntu 4096 Dec  5 12:21 [01;34mservice[0m
+-rwxr-xr-x 1 ubuntu ubuntu 1926 Dec  5 12:21 [01;32msetup.sh[0m
+drwxr-xr-x 4 ubuntu ubuntu 4096 Dec  5 12:36 [01;34mlab[0m
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment[00m$ ^C[?2004l[?2004h[?2004l
+^[[200~script -q -a lab/part4-session.log^[[201~[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment[00m$ [7mscript -q -a lab/part4-session.log[27mscript -q -a lab/part4-session.log
+[?2004l
+
+
+
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment[00m$ [7mscript -q -a lab/part4-session.log[27mscript -q -a lab/part4-session.log
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment[00m$ [7mgit config core.fileMode false[27mgit config core.fileMode false
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment[00m$ [7m./scenario.sh up[27m./scenario.sh up
+[?2004lbash: ./scenario.sh: No such file or directory
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment[00m$ [7mcd ~/enterprisebot-devops-assignment/lab[27mcd ~/enterprisebot-devops-assignment/lab
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7m./scenario.sh up[27m./scenario.sh up
+[?2004l==> applying cluster environment (cluster-state/)
+limitrange/debug-lab-guardrails created
+namespace/debug-lab unchanged
+==> installing the broken chart
+Error: UPGRADE FAILED: failed to create resource: Job.batch "migrate" is invalid: spec.template.spec.restartPolicy: Required value: valid values: "OnFailure", "Never"
+
+[2mhelm reported an error. That is not your machine misbehaving —[0m
+[2mit is part of the exercise. Read the error; it is evidence.[0m
+
+Lab is (partially) installed. Investigate with kubectl, fix the chart,
+re-run './scenario.sh up' to apply your fixes, and './scenario.sh verify'
+to check progress.
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ cd[K[Kexit
+[?2004lexit
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment[00m$ ls 
+[?2004lANSWERS.md  README.md  [0m[01;34mchart[0m  [01;34mlab[0m  part4-session.log  [01;34mservice[0m  [01;32msetup.sh[0m
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment[00m$ [7mrm ~/enterprisebot-devops-assignment/part4-session.log[27mrm ~/enterprisebot-devops-assignment/part4-session.log
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment[00m$ cd la [K[K[K[K[K[KCD LA[K[K[K[K[KCD[K[Kcd lab/
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mscript -q -a part4-session.log[27mscript -q -a part4-session.log
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mdocker pull docker.io/ebinterview/eb-debug-app:1.0.1[27mdocker pull docker.io/ebinterview/eb-debug-app:1.0.1
+[?2004l1.0.1: Pulling from ebinterview/eb-debug-app
+
+[1A[2Kc36c4b61cfba: Pulling fs layer [1B
+[1A[2K0783a66ae749: Pulling fs layer [1B
+[1A[2Kd82bc7a76a83: Pulling fs layer [1B
+[1A[2K68e4cd60e60f: Pulling fs layer [1B
+[1A[2K6b72b81ed966: Pulling fs layer [1B
+[1A[2Kefae86a3fb38: Pulling fs layer [1B
+[1A[2K6cdd517ba905: Pulling fs layer [1B
+[1A[2Kad7fcb30079d: Pulling fs layer [1B
+[1A[2Ke1089d61b200: Pulling fs layer [1B
+[1A[2K0f8b424aa0b9: Pulling fs layer [1B
+[1A[2Kd557676654e5: Pulling fs layer [1B
+[1A[2Ka0a865287d07: Pulling fs layer [1B
+[1A[2K2e4cf50eeb92: Pulling fs layer [1B[11A[2Kd82bc7a76a83: Download complete [11B[10A[2K68e4cd60e60f: Downloading [==================================================>]     168B/168B[10B[10A[2K68e4cd60e60f: Download complete [10B[12A[2K0783a66ae749: Download complete [12B[13A[2Kc36c4b61cfba: Download complete [13B[8A[2Kefae86a3fb38: Download complete [8B[4A[2K0f8b424aa0b9: Download complete [4B[3A[2Kd557676654e5: Downloading [==================================================>]     193B/193B[3B[9A[2K6b72b81ed966: Download complete [9B[6A[2Kad7fcb30079d: Download complete [6B[5A[2Ke1089d61b200: Download complete [5B[1A[2K2e4cf50eeb92: Download complete [1B[3A[2Kd557676654e5: Download complete [3B[6A[2Kad7fcb30079d: Extracting 1 s[6B[7A[2K6cdd517ba905: Download complete [7B[6A[2Kad7fcb30079d: Extracting 1 s[6B[2A[2Ka0a865287d07: Downloading [====================>                              ]  1.049MB/2.552MB[2B[6A[2Kad7fcb30079d: Extracting 1 s[6B[2A[2Ka0a865287d07: Downloading [====================>                              ]  1.049MB/2.552MB[2B[6A[2Kad7fcb30079d: Pull complete [6B[2A[2Ka0a865287d07: Downloading [=========================================>         ]  2.097MB/2.552MB[2B[1A[2K2e4cf50eeb92: Extracting 1 s[1B[2A[2Ka0a865287d07: Downloading [==================================================>]  2.552MB/2.552MB[2B[1A[2K2e4cf50eeb92: Pull complete [1B[2A[2Ka0a865287d07: Download complete [2B[13A[2Kc36c4b61cfba: Extracting 1 s[13B[13A[2Kc36c4b61cfba: Extracting 1 s[13B[13A[2Kc36c4b61cfba: Extracting 1 s[13B[13A[2Kc36c4b61cfba: Extracting 1 s[13B[13A[2Kc36c4b61cfba: Extracting 1 s[13B[13A[2Kc36c4b61cfba: Extracting 1 s[13B[13A[2Kc36c4b61cfba: Extracting 1 s[13B[13A[2Kc36c4b61cfba: Extracting 1 s[13B[13A[2Kc36c4b61cfba: Extracting 1 s[13B[13A[2Kc36c4b61cfba: Extracting 2 s[13B[13A[2Kc36c4b61cfba: Extracting 2 s[13B[13A[2Kc36c4b61cfba: Extracting 2 s[13B[13A[2Kc36c4b61cfba: Extracting 2 s[13B[13A[2Kc36c4b61cfba: Extracting 2 s[13B[13A[2Kc36c4b61cfba: Extracting 2 s[13B[13A[2Kc36c4b61cfba: Extracting 2 s[13B[13A[2Kc36c4b61cfba: Pull complete [13B[5A[2Ke1089d61b200: Pull complete [5B[4A[2K0f8b424aa0b9: Pull complete [4B[3A[2Kd557676654e5: Pull complete [3B[11A[2Kd82bc7a76a83: Pull complete [11B[10A[2K68e4cd60e60f: Pull complete [10B[12A[2K0783a66ae749: Extracting 1 s[12B[12A[2K0783a66ae749: Pull complete [12B[8A[2Kefae86a3fb38: Pull complete [8B[9A[2K6b72b81ed966: Pull complete [9B[7A[2K6cdd517ba905: Extracting 1 s[7B[7A[2K6cdd517ba905: Extracting 1 s[7B[7A[2K6cdd517ba905: Pull complete [7B[2A[2Ka0a865287d07: Extracting 1 s[2B[2A[2Ka0a865287d07: Extracting 1 s[2B[2A[2Ka0a865287d07: Extracting 1 s[2B[2A[2Ka0a865287d07: Extracting 1 s[2B[2A[2Ka0a865287d07: Extracting 1 s[2B[2A[2Ka0a865287d07: Pull complete [2BDigest: sha256:17f41698c10f5c18693339281b92d3cfef16d9fcffcad440a24e7ab19e05c443
+Status: Downloaded newer image for ebinterview/eb-debug-app:1.0.1
+docker.io/ebinterview/eb-debug-app:1.0.1
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mdocker create --name uidcheck docker.io/ebinterview/eb-debug-app:1.0.1[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cdocker create --name uidcheck docker.io/ebinterview/eb-debug-app:1.0.1
+[?2004l1acb440c21cb14cac6eefb20b5225106a865122f8d652f37e4ff4f8278df7192
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mdocker cp uidcheck:/etc/passwd - | grep nonroot[27mdocker cp uidcheck:/etc/passwd - | grep nonroot
+[?2004lgrep: (standard input): binary file matches
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mdocker rm uidcheck[27mdocker rm uidcheck
+[?2004luidcheck
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mdocker create --name uidcheck docker.io/ebinterview/eb-debug-app:1.0.1[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cdocker create --name uidcheck docker.io/ebinterview/eb-debug-app:1.0.1
+[?2004l8e181903ca4d90ccb501cb28bba9e06dfbb697bbb8a42c2d406090ad61d1400b
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mdocker cp uidcheck:/etc/passwd - | tar -xO | grep nonroot[27mdocker cp uidcheck:/etc/passwd - | tar -xO | grep nonroot
+[?2004l[01;31m[Knonroot[m[K:x:65532:65532:[01;31m[Knonroot[m[K:/home/[01;31m[Knonroot[m[K:/sbin/nologin
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mdocker rm uidcheck[27mdocker rm uidcheck
+[?2004luidcheck
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ ^C[?2004l[?2004h[?2004l
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7msed -i 's/restartPolicy: Always/restartPolicy: OnFailure/' broken-chart/templates/migrate-job.[27m[7my[27m[7maml[27m[A]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ sed -i 's/restartPolicy: Always/restartPolicy: OnFailure/' broken-chart/templates/migrate-job.yaml
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mgrep -n restartPolicy broken-chart/templates/migrate-job.yaml[27mgrep -n restartPolicy broken-chart/templates/migrate-job.yaml
+[?2004l[32m[K16[m[K[36m[K:[m[K      [01;31m[KrestartPolicy[m[K: OnFailure
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7msed -i 's/^  port: 8080$/  port: 8080\n  runAsUser: 65532/' broken-chart/values.yaml[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Csed -i 's/^  port: 8080$/  port: 8080\n  runAsUser: 65532/' broken-chart/values.yaml
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7msed -n '/^common:/,/^$/p' broken-chart/values.yaml[27msed -n '/^common:/,/^$/p' broken-chart/values.yaml
+[?2004lcommon:
+  # Every workload serves plain HTTP on this port.
+  port: 8080
+  runAsUser: 65532
+
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7med -i 's/^\(\s*\)runAsNonRoot: true$/\1runAsNonRoot: true\n\1runAsUser: {{ .Values.common.runA[27m[7ms[27m[7mUser }}/' \ [27m
+[7m  broken-chart/templates/{backend,gateway,worker,reporter,metrics,migrate-job}.yaml[27m[A[Aed -i 's/^\(\s*\)runAsNonRoot: true$/\1runAsNonRoot: true\n\1runAsUser: {{ .Values.common.runAsUser }}/' \
+  broken-chart/templates/{backend,gateway,worker,reporter,metrics,migrate-job}.yaml
+[?2004led: invalid option -- 'i'
+Try 'ed --help' for more information.
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ ed -i 's/^\(\s*\)runAsNonRoot: true$/\1runAsNonRoot: true\n\1runAsUser: {{ .Values.common.runAsUser }}/'   broken-chart/templates/{backend,gateway,worker,reporter,metrics,migrate-job}.yaml[A[44Psed -n '/^common:/,/^$/p' broken-chart/values.yaml
+[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ced -i 's/^\(\s*\)runAsNonRoot: true$/\1runAsNonRoot: true\n\1runAsUser: {{ .Values.common.runAsUser }}/'   broken-chart/templates/{backend,gateway,worker,reporter,metrics,migrate-job}.yaml[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Csed -i 's/^\(\s*\)runAsNonRoot: true$/\1runAsNonRoot: true\n\1runAsUser: {{ .Values.common.runA[1@s[A]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [C
+
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mgrep -n -A1 runAsNonRoot broken-chart/templates/*.yaml[27mgrep -n -A1 runAsNonRoot broken-chart/templates/*.yaml
+[?2004l[35m[Kbroken-chart/templates/backend.yaml[m[K[36m[K:[m[K[32m[K39[m[K[36m[K:[m[K            [01;31m[KrunAsNonRoot[m[K: true
+[35m[Kbroken-chart/templates/backend.yaml[m[K[36m[K-[m[K[32m[K40[m[K[36m[K-[m[K            runAsUser: {{ .Values.common.runAsUser }}
+[36m[K--[m[K
+[35m[Kbroken-chart/templates/gateway.yaml[m[K[36m[K:[m[K[32m[K39[m[K[36m[K:[m[K            [01;31m[KrunAsNonRoot[m[K: true
+[35m[Kbroken-chart/templates/gateway.yaml[m[K[36m[K-[m[K[32m[K40[m[K[36m[K-[m[K            runAsUser: {{ .Values.common.runAsUser }}
+[36m[K--[m[K
+[35m[Kbroken-chart/templates/metrics.yaml[m[K[36m[K:[m[K[32m[K39[m[K[36m[K:[m[K            [01;31m[KrunAsNonRoot[m[K: true
+[35m[Kbroken-chart/templates/metrics.yaml[m[K[36m[K-[m[K[32m[K40[m[K[36m[K-[m[K            runAsUser: {{ .Values.common.runAsUser }}
+[36m[K--[m[K
+[35m[Kbroken-chart/templates/migrate-job.yaml[m[K[36m[K:[m[K[32m[K29[m[K[36m[K:[m[K            [01;31m[KrunAsNonRoot[m[K: true
+[35m[Kbroken-chart/templates/migrate-job.yaml[m[K[36m[K-[m[K[32m[K30[m[K[36m[K-[m[K            runAsUser: {{ .Values.common.runAsUser }}
+[36m[K--[m[K
+[35m[Kbroken-chart/templates/reporter.yaml[m[K[36m[K:[m[K[32m[K44[m[K[36m[K:[m[K            [01;31m[KrunAsNonRoot[m[K: true
+[35m[Kbroken-chart/templates/reporter.yaml[m[K[36m[K-[m[K[32m[K45[m[K[36m[K-[m[K            runAsUser: {{ .Values.common.runAsUser }}
+[36m[K--[m[K
+[35m[Kbroken-chart/templates/worker.yaml[m[K[36m[K:[m[K[32m[K39[m[K[36m[K:[m[K            [01;31m[KrunAsNonRoot[m[K: true
+[35m[Kbroken-chart/templates/worker.yaml[m[K[36m[K-[m[K[32m[K40[m[K[36m[K-[m[K            runAsUser: {{ .Values.common.runAsUser }}
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mhelm template debug-lab broken-chart -n debug-lab | grep -n runAsUser[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Chelm template debug-lab broken-chart -n debug-lab | grep -n runAsUser
+[?2004l[32m[K147[m[K[36m[K:[m[K            [01;31m[KrunAsUser[m[K: 65532
+[32m[K208[m[K[36m[K:[m[K            [01;31m[KrunAsUser[m[K: 65532
+[32m[K267[m[K[36m[K:[m[K            [01;31m[KrunAsUser[m[K: 65532
+[32m[K331[m[K[36m[K:[m[K            [01;31m[KrunAsUser[m[K: 65532
+[32m[K390[m[K[36m[K:[m[K            [01;31m[KrunAsUser[m[K: 65532
+[32m[K434[m[K[36m[K:[m[K            [01;31m[KrunAsUser[m[K: 65532
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ ls
+[?2004lFINDINGS.md  [0m[01;34mbroken-chart[0m  [01;34mcluster-state[0m  part4-session.log  [01;32mscenario.sh[0m
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7m./scenario.sh up[27m./scenario.sh up
+[?2004l==> applying cluster environment (cluster-state/)
+limitrange/debug-lab-guardrails unchanged
+namespace/debug-lab unchanged
+==> installing the broken chart
+Release "debug-lab" has been upgraded. Happy Helming!
+NAME: debug-lab
+LAST DEPLOYED: Sat Dec  5 13:57:02 2026
+NAMESPACE: debug-lab
+STATUS: deployed
+REVISION: 3
+TEST SUITE: None
+NOTES:
+debug-lab installed into namespace debug-lab.
+
+Goal state:
+  * migrate Job: Completed
+  * backend, gateway, worker, reporter, metrics: all pods Running and 1/1 Ready
+  * gateway /status reports {"self":"ok","backend":"ok",...}
+
+Check your progress at any time:
+  ./scenario.sh verify
+
+Lab is (partially) installed. Investigate with kubectl, fix the chart,
+re-run './scenario.sh up' to apply your fixes, and './scenario.sh verify'
+to check progress.
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mkubectl -n debug-lab get pods[27mkubectl -n debug-lab get pods
+[?2004lNAME                        READY   STATUS                       RESTARTS      AGE
+backend-565ccb9466-vjkdd    0/1     Running                      0             51s
+backend-794fdd8bbd-tjpf9    0/1     CreateContainerConfigError   0             76m
+gateway-5c9dd78594-t9vsl    0/1     Running                      0             51s
+gateway-6ddf8cd98d-cgd7c    0/1     CreateContainerConfigError   0             76m
+metrics-95b697765-h24cm     0/1     CreateContainerConfigError   0             76m
+migrate-zd5sr               0/1     Completed                    0             50s
+reporter-86d6b886f5-s9bxg   0/1     Running                      0             51s
+reporter-969499965-jmv4c    0/1     CreateContainerConfigError   0             76m
+worker-5466b784f4-2wmhg     0/1     CrashLoopBackOff             2 (17s ago)   51s
+worker-c74cb95bd-vt56n      0/1     CreateContainerConfigError   0             76m
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mkubectl -n debug-lab get events --sort-by=.lastTimestamp | tail -20[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ckubectl -n debug-lab get events --sort-by=.lastTimestamp | tail -20
+[?2004l58s         Normal    Created             pod/migrate-zd5sr                Created container migrate
+58s         Normal    Pulled              pod/reporter-86d6b886f5-s9bxg    Container image "docker.io/ebinterview/eb-debug-app:1.0.1" already present on machine
+56s         Normal    Started             pod/reporter-86d6b886f5-s9bxg    Started container reporter
+56s         Normal    Started             pod/gateway-5c9dd78594-t9vsl     Started container gateway
+56s         Normal    Started             pod/migrate-zd5sr                Started container migrate
+56s         Normal    Started             pod/backend-565ccb9466-vjkdd     Started container backend
+49s         Normal    Completed           job/migrate                      Job completed
+32s         Normal    Pulled              pod/backend-794fdd8bbd-tjpf9     Container image "docker.io/ebinterview/eb-debug-app:1.0.1" already present on machine
+29s         Normal    Pulled              pod/worker-c74cb95bd-vt56n       Container image "docker.io/ebinterview/eb-debug-app:1.0.1" already present on machine
+28s         Normal    Pulled              pod/metrics-95b697765-h24cm      Container image "docker.io/ebinterview/eb-debug-app:1.0.1" already present on machine
+24s         Normal    Pulled              pod/gateway-6ddf8cd98d-cgd7c     Container image "docker.io/ebinterview/eb-debug-app:1.0.1" already present on machine
+24s         Warning   FailedCreate        replicaset/metrics-6cd9c5666c    (combined from similar events): Error creating: pods "metrics-6cd9c5666c-85x8r" is forbidden: maximum cpu usage per Container is 1, but limit is 4
+23s         Normal    Pulled              pod/reporter-969499965-jmv4c     Container image "docker.io/ebinterview/eb-debug-app:1.0.1" already present on machine
+7s          Normal    Pulled              pod/worker-5466b784f4-2wmhg      Container image "docker.io/ebinterview/eb-debug-app:1.0.1" already present on machine
+7s          Normal    Created             pod/worker-5466b784f4-2wmhg      Created container worker
+4s          Warning   Unhealthy           pod/backend-565ccb9466-vjkdd     Readiness probe failed: Get "http://10.244.0.20:8080/healthz": dial tcp 10.244.0.20:8080: connect: connection refused
+4s          Warning   Unhealthy           pod/reporter-86d6b886f5-s9bxg    Readiness probe failed: Get "http://10.244.0.18:8080/healthz": dial tcp 10.244.0.18:8080: connect: connection refused
+4s          Warning   Unhealthy           pod/gateway-5c9dd78594-t9vsl     Readiness probe failed: Get "http://10.244.0.17:8080/healthz": dial tcp 10.244.0.17:8080: connect: connection refused
+3s          Normal    Started             pod/worker-5466b784f4-2wmhg      Started container worker
+0s          Warning   BackOff             pod/worker-5466b784f4-2wmhg      Back-off restarting failed container worker in pod worker-5466b784f4-2wmhg_debug-lab(b9eaf9fb-2b17-47ef-b4b4-82a737148ac7)
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7m./scenario.sh verify[27m./scenario.sh verify
+[?2004l==> verifying goal state in namespace debug-lab
+  [32mPASS[0m  migrate Job completed
+  [31mFAIL[0m  deployment backend: 0/1 ready
+  [31mFAIL[0m  deployment gateway: 0/1 ready
+  [31mFAIL[0m  deployment worker: 0/1 ready
+  [31mFAIL[0m  deployment reporter: 0/1 ready
+  [31mFAIL[0m  deployment metrics: 0/1 ready
+  [31mFAIL[0m  1 pod(s) in CrashLoopBackOff
+  [31mFAIL[0m  ServiceAccount debug-lab/reporter cannot list pods
+  [31mFAIL[0m  backend does not answer on http://backend:8080/healthz
+  [31mFAIL[0m  gateway /status does not report backend=ok
+  [31mFAIL[0m  reporter /report does not return a pod count
+
+[31m10 check(s) failing[0m, 1 passing. Keep digging — every failure is a symptom.
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ ^C[?2004l[?2004h[?2004l
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ ^C[?2004l[?2004h[?2004l
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mkubectl -n debug-lab logs deploy/worker[27mkubectl -n debug-lab logs deploy/worker
+[?2004lFound 2 pods, using pod/worker-5466b784f4-2wmhg
+2026/12/05 14:23:59 FATAL: worker could not initialise its cache: mkdir /var/cache/app: read-only file system — the process needs a writable directory at /var/cache/app (mount a volume there, or set CACHE_DIR)
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mkubectl -n debug-lab logs deploy/worker --previous[27mkubectl -n debug-lab logs deploy/worker --previous
+[?2004lFound 2 pods, using pod/worker-5466b784f4-2wmhg
+2026/12/05 14:23:59 FATAL: worker could not initialise its cache: mkdir /var/cache/app: read-only file system — the process needs a writable directory at /var/cache/app (mount a volume there, or set CACHE_DIR)
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mkubectl -n debug-lab logs deploy/backend[27mkubectl -n debug-lab logs deploy/backend
+[?2004lFound 2 pods, using pod/backend-565ccb9466-vjkdd
+2026/12/05 13:57:18 eb-debug-app 2.0.0 starting: mode=api pod=backend-565ccb9466-vjkdd listening on :8081 (image default is 8081; set PORT to override)
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ kubectl -n debug-lab logs deploy/backend[K[K[K[K[K[K[Kgte[K[Kateway
+[?2004lFound 2 pods, using pod/gateway-5c9dd78594-t9vsl
+2026/12/05 13:57:18 eb-debug-app 2.0.0 starting: mode=gateway pod=gateway-5c9dd78594-t9vsl listening on :8081 (image default is 8081; set PORT to override)
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ kubectl -n debug-lab logs deploy/gateway[K[K[K[K[K[K[Kreportes[Ke[Kr
+[?2004lFound 2 pods, using pod/reporter-86d6b886f5-s9bxg
+2026/12/05 13:57:18 eb-debug-app 2.0.0 starting: mode=reporter pod=reporter-86d6b886f5-s9bxg listening on :8081 (image default is 8081; set PORT to override)
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mkubectl -n debug-lab get rolebinding reporter-read -o yaml[27mkubectl -n debug-lab get rolebinding reporter-read -o yaml
+[?2004lapiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  annotations:
+    meta.helm.sh/release-name: debug-lab
+    meta.helm.sh/release-namespace: debug-lab
+  creationTimestamp: "2026-12-05T12:41:37Z"
+  labels:
+    app: reporter
+    app.kubernetes.io/managed-by: Helm
+    app.kubernetes.io/part-of: eb-debug-lab
+    helm.sh/chart: debug-lab-2.0.0
+  name: reporter-read
+  namespace: debug-lab
+  resourceVersion: "1979"
+  uid: 96ec9dd3-0180-4f91-8810-385fdc83d05a
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: Role
+  name: reporter-read
+subjects:
+- kind: ServiceAccount
+  name: default
+  namespace: debug-lab
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mkubectl -n debug-lab get deploy reporter -o jsonpath='{.spec.template.spec.serviceAccountName}[27m[7m'[27m[A]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ kubectl -n debug-lab get deploy reporter -o jsonpath='{.spec.template.spec.serviceAccountName}'
+[?2004lreporter[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mgit add -A && git commit -m "lab: fix migrate restartPolicy and numeric runAsUser"[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cgit add -A && git commit -m "lab: fix migrate restartPolicy and numeric runAsUser"
+[?2004lAuthor identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: empty ident name (for <ubuntu@DESKTOP-P1DV17D.localdomain>) not allowed
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mgit config --global user.email "[27mgit config --global user.email "venkatdatla9@gmail.com"
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mgit config --global user.email "[27mgit config --global user.email "datla-24"
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ git config --global user.email "datla-24"[14@venkatdatla9@gmail.com[C[27@add -A && git commit -m "lab: fix migrate restartPolicy and numeric runAsUser[C
+[?2004lAuthor identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: empty ident name (for <datla-24nloaded newer image for ebinterview/eb-debug-app:1.0.1
+docker.io/ebinterview/eb-debug-app:1.0.1
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mdocker create --name uidcheck docker.io/ebinterview/eb-debug-app:1.0.1[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cdocker create --name uidcheck docker.io/ebinterview/eb-debug-app:1.0.1
+[?2004l1acb440c21cb14cac6eefb20b5225106a865122f8d652f37e4ff4f8278df7192
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mdocker cp uidcheck:/etc/passwd - | grep nonroot[27mdocker cp uidcheck:/etc/passwd - | grep nonroot
+[?2004lgrep: (standard input): binary file matches
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mdocker rm uidcheck[27mdocker rm uidcheck
+[?2004luidcheck
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mdocker create --name uidcheck docker.io/ebinterview/eb-debug-app:1.0.1[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cdocker create --name uidcheck docker.io/ebinterview/eb-debug-app:1.0.1
+[?2004l8e181903ca4d90ccb501cb28bba9e06dfbb697bbb8a42c2d406090ad61d1400b
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mdocker cp uidcheck:/etc/passwd - | tar -xO | grep nonroot[27mdocker cp uidcheck:/etc/passwd - | tar -xO | grep nonroot
+[?2004l[01;31m[Knonroot[m[K:x:65532:65532:[01;31m[Knonroot[m[K:/home/[01;31m[Knonroot[m[K:/sbin/nologin
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mdocker rm uidcheck[27mdocker rm uidcheck
+[?2004luidcheck
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ ^C[?2004l[?2004h[?2004l
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7msete --name uidcheck docker.io/ebinterview/eb-debug-app:1.0.1
+[?2004l1acb440c21cb14cac6eefb20b5225106a865122f8d652f37e4ff4f8278df7192
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mdocker cp uidcheck:/etc/passwd - | grep nonroot[27mdocker cp uidcheck:/etc/passwd - | grep nonroot
+[?2004lgrep: (standard input): binary file matches
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mdocker rm uidcheck[27mdocker rm uidcheck
+[?2004luidcheck
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mdocker create --name uidcheck docker.io/ebinterview/eb-debug-app:1.0.1[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cdocker create --name uidcheck docker.io/ebinterview/eb-debug-app:1.0.1
+[?2004l8e181903ca4d90ccb501cb28bba9e06dfbb697bbb8a42c2d406090ad61d1400b
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mdocker cp uidcheck:/etc/passwd - | tar -xO | grep nonroot[27mdocker cp uidcheck:/etc/passwd - | tar -xO | grep nonroot
+[?2004l[01;31m[Knonroot[m[K:x:65532:65532:[01;31m[Knonroot[m[K:/home/[01;31m[Knonroot[m[K:/sbin/nologin
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mdocker rm uidcheck[27mdocker rm uidcheck
+[?2004luidcheck
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ ^C[?2004l[?2004h[?2004l
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7msed -i 's/restartPolicy: Always/restartPolicy: OnFailure/' broken-chart/templates/migrate-job.[27m[7my[27m[7maml[27m[A]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ sed -i 's/restartPolicy: Always/restartPolicy: OnFailure/' broken-chart/templates/migrate-job.yaml
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mgrep -n restartPolicy broken-chart/templates/migrate-job.yaml[27mgrep -n restartPolicy broken-chart/templates/migrate-job.yaml
+[?2004l[32m[K16[m[K[36m[K:[m[K      [01;31m[KrestartPolicy[m[K: OnFailure
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7msed -i 's/^  -devops-assignment/lab[00m$ ^C[?2004l[?2004h[?2004l
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7msed -i 's/restartPolicy: Always/restartPolicy: OnFailure/' broken-chart/templates/migrate-job.[27m[7my[27m[7maml[27m[A]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ sed -i 's/restartPolicy: Always/restartPolicy: OnFailure/' broken-chart/templates/migrate-job.yaml
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mgrep -n restartPolicy broken-chart/templates/migrate-job.yaml[27mgrep -n restartPolicy broken-chart/templates/migrate-job.yaml
+[?2004l[32m[K16[m[K[36m[K:[m[K      [01;31m[KrestartPolicy[m[K: OnFailure
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7msed -i 's/^  port: 8080$/  port: 8080\n  runAsUser: 65532/' broken-chart/values.yaml[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Csed -i 's/^  port: 8080$/  port: 8080\n  runAsUser: 65532/' broken-chart/values.yaml
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7msed -n '/^common:/,/^$/p' broken-chart/values.yaml[27msed -n '/^common:/,/^$/p' broken-chart/values.yaml
+[?2004lcommon:
+  # Every workload serves plain HTTP on this port.
+  port: 8080
+  runAsUser: 65532
+
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7med -i 's/^\(\s*\)runAsNonRoot: true$/\1runAsNonRoot: true\n\1runAsUser: {{ .Values.common.runA[27m[7ms[27m[7mUser }}/' \ [27m
+[7m  broken-chart/templates/{backend,gateway,worker,reporter,metrics,migrate-job}.yaml[27m[A[Aed -i 's/^\(\s*\)runAsNonRoot: true$/\1runAsNonRoot: true\n\1runAsUser: {{ .Values.common.runAsUser }}/' \
+  broken-chart/templates/{backend,gateway,worker,reporter,metrics,migrate-job}.yaml
+[?2004led: invalid option -- 'i'
+Try 'ed --help' for more information.
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ ed -i 's/^\(\s*\)runAsNonRoot: true$/\1runAsNonRoot: true\n\1runAsUser: {{ .Values.common.runAsUser }}/'   broken-chart/templates/{backend,gateway,worker,reporter,metrics,migrate-job}.yaml[A[44Psed -n '/^common:/,/^$/p' broken-chart/values.yaml
+[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cd -i 's/restartPolicy: Always/restartPolicy: OnFailure/' broken-chart/templates/migrate-job.[27m[7my[27m[7maml[27m[A]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ sed -i 's/restartPolicy: Always/restartPolicy: OnFailure/' broken-chart/templates/migrate-job.yaml
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mgrep -n restartPolicy broken-chart/templates/migrate-job.yaml[27mgrep -n restartPolicy broken-chart/templates/migrate-job.yaml
+[?2004l[32m[K16[m[K[36m[K:[m[K      [01;31m[KrestartPolicy[m[K: OnFailure
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7msed -i 's/^  port: 8080$/  port: 8080\n  runAsUser: 65532/' broken-chart/values.yaml[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Csed -i 's/^  port: 8080$/  port: 8080\n  runAsUser: 65532/' broken-chart/values.yaml
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7msed -n '/^common:/,/^$/p' broken-chart/values.yaml[27msed -n '/^common:/,/^$/p' broken-chart/values.yaml
+[?2004lcommon:
+  # Every workload serves plain HTTP on this port.
+  port: 8080
+  runAsUser: 65532
+
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7med -i 's/^\(\s*\)runAsNonRoot: true$/\1runAsNonRoot: true\n\1runAsUser: {{ .Values.common.runA[27m[7ms[27m[7mUser }}/' \ [27m
+[7m  broken-chart/templates/{backend,gateway,worker,reporter,metrics,migrate-job}.yaml[27m[A[Aed -i 's/^\(\s*\)runAsNonRoot: true$/\1runAsNonRoot: true\n\1runAsUser: {{ .Values.common.runAsUser }}/' \
+  broken-chart/templates/{backend,gateway,worker,reporter,metrics,migrate-job}.yaml
+[?2004led: invalid option -- 'i'
+Try 'ed --help' for more information.
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ ed -i 's/^\(\s*\)runAsNonRoot: true$/\1runAsNonRoot: true\n\1runAsUser: {{ .Values.common.runAsUser }}/'   broken-chart/templates/{backend,gateway,worker,reporter,metrics,migrate-job}.yaml[A[44Psed -n '/^common:/,/^$/p' broken-chart/values.yaml
+[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ced -i 's/^\(\s*\)runAsNonRoot: true$/\1runAsNonRoot: true\n\1runAsUser: {{ .Values.common.runAsUser }}/'   broken-chart/templates/{backend,gateway,worker,reporter,metrics,migrate-job}.yaml[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cport: 8080$/  port: 8080\n  runAsUser: 65532/' broken-chart/values.yaml[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Csed -i 's/^  port: 8080$/  port: 8080\n  runAsUser: 65532/' broken-chart/values.yaml
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7msed -n '/^common:/,/^$/p' broken-chart/values.yaml[27msed -n '/^common:/,/^$/p' broken-chart/values.yaml
+[?2004lcommon:
+  # Every workload serves plain HTTP on this port.
+  port: 8080
+  runAsUser: 65532
+
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7med -i 's/^\(\s*\)runAsNonRoot: true$/\1runAsNonRoot: true\n\1runAsUser: {{ .Values.common.runA[27m[7ms[27m[7mUser }}/' \ [27m
+[7m  broken-chart/templates/{backend,gateway,worker,reporter,metrics,migrate-job}.yaml[27m[A[Aed -i 's/^\(\s*\)runAsNonRoot: true$/\1runAsNonRoot: true\n\1runAsUser: {{ .Values.common.runAsUser }}/' \
+  broken-chart/templates/{backend,gateway,worker,reporter,metrics,migrate-job}.yaml
+[?2004led: invalid option -- 'i'
+Try 'ed --help' for more information.
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ ed -i 's/^\(\s*\)runAsNonRoot: true$/\1runAsNonRoot: true\n\1runAsUser: {{ .Values.common.runAsUser }}/'   broken-chart/templates/{backend,gateway,worker,reporter,metrics,migrate-job}.yaml[A[44Psed -n '/^common:/,/^$/p' broken-chart/values.yaml
+[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ced -i 's/^\(\s*\)runAsNonRoot: true$/\1runAsNonRoot: true\n\1runAsUser: {{ .Values.common.runAsUser }}/'   broken-chart/templates/{backend,gateway,worker,reporter,metrics,migrate-job}.yaml[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Csed -i 's/^\(\s*\)runAsNonRoot: true$/\1runAsNonRoot: true\n\1runAsUser: {{ .Values.common.runA[1@s[A]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [C
+
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mgrep -n -A1 runAsNonRoot broken-chart/templates/*.yaml[27mgrep -n -A1 runAsNonRoot broken-chart/templates/*.yaml
+[?2004l[35m[Kbroken-chart/templates/backend.yaml[m[K[36m[K:[m[K[32m[K39[m[K[36m[K:[m[K            [01;31m[KrunAsNonRoot[m[K: true
+[35m[Kbroken-chart/templates/backend.yaml[m[K[36m[K-[m[K[32m[K40[m[K[36m[K-[m[K            runAsUser: {{ .Values.common.runAsUser }}
+[36m[K--[m[K
+[35m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ced -i 's/^\(\s*\)runAsNonRoot: true$/\1runAsNonRoot: true\n\1runAsUser: {{ .Values.common.runAsUser }}/'   broken-chart/templates/{backend,gateway,worker,reporter,metrics,migrate-job}.yaml[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Csed -i 's/^\(\s*\)runAsNonRoot: true$/\1runAsNonRoot: true\n\1runAsUser: {{ .Values.common.runA[1@s[A]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [C
+
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mgrep -n -A1 runAsNonRoot broken-chart/templates/*.yaml[27mgrep -n -A1 runAsNonRoot broken-chart/templates/*.yaml
+[?2004l[35m[Kbroken-chart/templates/backend.yaml[m[K[36m[K:[m[K[32m[K39[m[K[36m[K:[m[K            [01;31m[KrunAsNonRoot[m[K: true
+[35m[Kbroken-chart/templates/backend.yaml[m[K[36m[K-[m[K[32m[K40[m[K[36m[K-[m[K            runAsUser: {{ .Values.common.runAsUser }}
+[36m[K--[m[K
+[35m[Kbroken-chart/templates/gateway.yaml[m[K[36m[K:[m[K[32m[K39[m[K[36m[K:[m[K            [01;31m[KrunAsNonRoot[m[K: true
+[35m[Kbroken-chart/templates/gateway.yaml[m[K[36m[K-[m[K[32m[K40[m[K[36m[K-[m[K            runAsUser: {{ .Values.common.runAsUser }}
+[36m[K--[m[K
+[35m[Kbroken-chart/templates/metrics.yaml[m[K[36m[K:[m[K[32m[K39[m[K[36m[K:[m[K            [01;31m[KrunAsNonRoot[m[K: true
+[35m[Kbroken-chart/templates/metrics.yaml[m[K[36m[K-[m[K[32m[K40[m[K[36m[K-[m[K            runAsUser: {{ .Values.common.runAsUser }}
+[36m[K--[m[K
+[35m[Kbroken-chart/templates/migrate-job.yaml[m[K[36m[K:[m[K[32m[K29[m[K[36m[K:[m[K            [01;31m[KrunAsNonRoot[m[K: true
+[35m[Kbroken-chart/templates/migrate-job.yaml[m[K[36m[K-[m[K[32m[K30[m[K[36m[K-[m[K            runAsUser: {{ .Values.common.runAsUser }}
+[36m[K--[m[K
+[35m[Kbroken-chart/templates/reporter.yaml[m[K[36m[K:[m[K[32m[K44[m[K[36m[K:[m[K            [01;31m[KrunAsNonRoot[m[K: true
+[35m[Kbroken-chart/templates/reporter.yaml[m[K[36m[K-[m[K[32m[K45[m[K[36m[K-[m[K            runAsUser: {{ .Values.common.runAsUser }}
+[36m[K--[m[K
+[35m[Kbroken-chart/templates/worker.yaml[m[K[36m[K:[m[K[32m[K39[m[K[36m[K:[m[K            [01;31m[KrunAsNonRoot[m[K: true
+[35m[Kbroken-chart/templates/worker.yaml[m[K[36m[K-[m[K[32m[K40[m[K[36m[K-[m[K            runAsUser: {{ .Values.common.runAsUser }}
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mhelm template debug-lab broken-chart -n debug-lab | grep -n runAsUser[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Chelm template debug-lab broken-chart -n debug-lab | grep -n runAsUser
+[?2004l[32m[K147[m[K[36m[K:[m[K            [01;31m[KrunAsUser[m[K: 65532
+[32m[K208[m[K[36m[K:[m[K     sed -i 's/^\(\s*\)runAsNonRoot: true$/\1runAsNonRoot: true\n\1runAsUser: {{ .Values.common.runA[1@s[A]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [C
+
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mgrep -n -A1 runAsNonRoot broken-chart/templates/*.yaml[27mgrep -n -A1 runAsNonRoot broken-chart/templates/*.yaml
+[?2004l[35m[Kbroken-chart/templates/backend.yaml[m[K[36m[K:[m[K[32m[K39[m[K[36m[K:[m[K            [01;31m[KrunAsNonRoot[m[K: true
+[35m[Kbroken-chart/templates/backend.yaml[m[K[36m[K-[m[K[32m[K40[m[K[36m[K-[m[K            runAsUser: {{ .Values.common.runAsUser }}
+[36m[K--[m[K
+[35m[Kbroken-chart/templates/gateway.yaml[m[K[36m[K:[m[K[32m[K39[m[K[36m[K:[m[K            [01;31m[KrunAsNonRoot[m[K: true
+[35m[Kbroken-chart/templates/gateway.yaml[m[K[36m[K-[m[K[32m[K40[m[K[36m[K-[m[K            runAsUser: {{ .Values.common.runAsUser }}
+[36m[K--[m[K
+[35m[Kbroken-chart/templates/metrics.yaml[m[K[36m[K:[m[K[32m[K39[m[K[36m[K:[m[K            [01;31m[KrunAsNonRoot[m[K: true
+[35m[Kbroken-chart/templates/metrics.yaml[m[K[36m[K-[m[K[32m[K40[m[K[36m[K-[m[K            runAsUser: {{ .Values.common.runAsUser }}
+[36m[K--[m[K
+[35m[Kbroken-chart/templates/migrate-job.yaml[m[K[36m[K:[m[K[32m[K29[m[K[36m[K:[m[K            [01;31m[KrunAsNonRoot[m[K: true
+[35m[Kbroken-chart/templates/migrate-job.yaml[m[K[36m[K-[m[K[32m[K30[m[K[36m[K-[m[K            runAsUser: {{ .Values.common.runAsUser }}
+[36m[K--[m[K
+[35m[Kbroken-chart/templates/reporter.yaml[m[K[36m[K:[m[K[32m[K44[m[K[36m[K:[m[K            [01;31m[KrunAsNonRoot[m[K: true
+[35m[Kbroken-chart/templates/reporter.yaml[m[K[36m[K-[m[K[32m[K45[m[K[36m[K-[m[K            runAsUser: {{ .Values.common.runAsUser }}
+[36m[K--[m[K
+[35m[Kbroken-chart/templates/worker.yaml[m[K[36m[K:[m[K[32m[K39[m[K[36m[K:[m[K            [01;31m[KrunAsNonRoot[m[K: true
+[35m[Kbroken-chart/templates/worker.yaml[m[K[36m[K-[m[K[32m[K40[m[K[36m[K-[m[K            runAsUser: {{ .Values.common.runAsUser }}
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mhelm template debug-lab broken-chart -n debug-lab | grep -n runAsUser[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Chelm template debug-lab broken-chart -n debug-lab | grep -n runAsUser
+[?2004l[32m[K147[m[K[36m[K:[m[K            [01;31m[KrunAsUser[m[K: 65532
+[32m[K208[m[K[36m[K:[m[K            [01;31m[KrunAsUser[m[K: 65532
+[32m[K267[m[K[36m[K:[m[K            [01;31m[KrunAsUser[m[K: 65532
+[32m[K331[m[K[36m[K:[m[K            [01;31m[KrunAsUser[m[K: 65532
+[32m[K390[m[K[36m[K:[m[K            [01;31m[KrunAsUser[m[K: 65532
+[32m[K434[m[K[36m[K:[m[K            [01;31m[KrunAsUser[m[K: 65532
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/ente[Kbroken-chart/templates/gateway.yaml[m[K[36m[K:[m[K[32m[K39[m[K[36m[K:[m[K            [01;31m[KrunAsNonRoot[m[K: true
+[35m[Kbroken-chart/templates/gateway.yaml[m[K[36m[K-[m[K[32m[K40[m[K[36m[K-[m[K            runAsUser: {{ .Values.common.runAsUser }}
+[36m[K--[m[K
+[35m[Kbroken-chart/templates/metrics.yaml[m[K[36m[K:[m[K[32m[K39[m[K[36m[K:[m[K            [01;31m[KrunAsNonRoot[m[K: true
+[35m[Kbroken-chart/templates/metrics.yaml[m[K[36m[K-[m[K[32m[K40[m[K[36m[K-[m[K            runAsUser: {{ .Values.common.runAsUser }}
+[36m[K--[m[K
+[35m[Kbroken-chart/templates/migrate-job.yaml[m[K[36m[K:[m[K[32m[K29[m[K[36m[K:[m[K            [01;31m[KrunAsNonRoot[m[K: true
+[35m[Kbroken-chart/templates/migrate-job.yaml[m[K[36m[K-[m[K[32m[K30[m[K[36m[K-[m[K            runAsUser: {{ .Values.common.runAsUser }}
+[36m[K--[m[K
+[35m[Kbroken-chart/templates/reporter.yaml[m[K[36m[K:[m[K[32m[K44[m[K[36m[K:[m[K            [01;31m[KrunAsNonRoot[m[K: true
+[35m[Kbroken-chart/templates/reporter.yaml[m[K[36m[K-[m[K[32m[K45[m[K[36m[K-[m[K            runAsUser: {{ .Values.common.runAsUser }}
+[36m[K--[m[K
+[35m[Kbroken-chart/templates/worker.yaml[m[K[36m[K:[m[K[32m[K39[m[K[36m[K:[m[K            [01;31m[KrunAsNonRoot[m[K: true
+[35m[Kbroken-chart/templates/worker.yaml[m[K[36m[K-[m[K[32m[K40[m[K[36m[K-[m[K            runAsUser: {{ .Values.common.runAsUser }}
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mhelm template debug-lab broken-chart -n debug-lab | grep -n runAsUser[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Chelm template debug-lab broken-chart -n debug-lab | grep -n runAsUser
+[?2004l[32m[K147[m[K[36m[K:[m[K            [01;31m[KrunAsUser[m[K: 65532
+[32m[K208[m[K[36m[K:[m[K            [01;31m[KrunAsUser[m[K: 65532
+[32m[K267[m[K[36m[K:[m[K            [01;31m[KrunAsUser[m[K: 65532
+[32m[K331[m[K[36m[K:[m[K            [01;31m[KrunAsUser[m[K: 65532
+[32m[K390[m[K[36m[K:[m[K            [01;31m[KrunAsUser[m[K: 65532
+[32m[K434[m[K[36m[K:[m[K            [01;31m[KrunAsUser[m[K: 65532
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ ls
+[?2004lFINDINGS.md  [0m[01;34mbroken-chart[0m  [01;34mcluster-state[0m  part4-session.log  [01;32mscenario.sh[0m
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7m./scenario.sh up[27m./scenario.sh up
+[?2004l==> applying cluster environment (cluster-state/)
+limitrange/debug-lab-guardrails unchanged
+namespace/debug-lab unchanged
+==> installing the broken chart
+Release "debug-lab" has been        [01;31m[KrunAsUser[m[K: 65532
+[32m[K267[m[K[36m[K:[m[K            [01;31m[KrunAsUser[m[K: 65532
+[32m[K331[m[K[36m[K:[m[K            [01;31m[KrunAsUser[m[K: 65532
+[32m[K390[m[K[36m[K:[m[K            [01;31m[KrunAsUser[m[K: 65532
+[32m[K434[m[K[36m[K:[m[K            [01;31m[KrunAsUser[m[K: 65532
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ ls
+[?2004lFINDINGS.md  [0m[01;34mbroken-chart[0m  [01;34mcluster-state[0m  part4-session.log  [01;32mscenario.sh[0m
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7m./scenario.sh up[27m./scenario.sh up
+[?2004l==> applying cluster environment (cluster-state/)
+limitrange/debug-lab-guardrails unchanged
+namespace/debug-lab unchanged
+==> installing the broken chart
+Release "debug-lab" has been upgraded. Happy Helming!
+NAME: debug-lab
+LAST DEPLOYED: Sat Dec  5 13:57:02 2026
+NAMESPACE: debug-lab
+STATUS: deployed
+REVISION: 3
+TEST SUITE: None
+NOTES:
+debug-lab installed into namespace debug-lab.
+
+Goal state:
+  * migrate Job: Completed
+  * backend, gateway, worker, reporter, metrics: all pods Running and 1/1 Ready
+  * gateway /status reports {"self":"ok","backend":"ok",...}
+
+Check your progress at any time:
+  ./scenario.sh verify
+
+Lab is (partially) installed. Investigate with kubectl, fix the chart,
+re-run './scenario.sh up' to apply your fixes, and './scenario.sh verify'
+to check progress.
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mkubectl -n debug-lab get pods[27mkubectl -n debug-lab get pods
+[?2004lNAME                        READY   STATUS                       RESTARTS      AGE
+backend-565ccb9466-vjkdd    0/1     Running                      0             51s
+backend-794fdd8bbd-tjpf9    0/1     CreateContainerConfigError   0             76m
+gateway-5c9dd78594-t9vsl    0/1     Running                      0             51s
+gateway-6ddf8cd98d-cgd7c    0/1     CreateContainerConfigError   0             76m
+metrics-95b697765-h24cm     0/1     CreateContainerConfigError   0             76m
+migrate-zd5sr               0/1     Completed                    0             50s
+reporter-86d6b886f5-s9bxg   0/1     Running                      0             51s
+reporter-969499965-jmv4c    0/1     CreateContainerConfigError   0             76m
+worker-5466b784f4-2wmhg     0/1     CrashLoopBackOff             2 (17s ago)   51s
+worker-c74cb95bd-vt56n      0/1     CreateContainerConfigError   0             76m
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mkubectl -n debug-lab get events --sort-by=.lastTimestamp | tail -20[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[rprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ ls
+[?2004lFINDINGS.md  [0m[01;34mbroken-chart[0m  [01;34mcluster-state[0m  part4-session.log  [01;32mscenario.sh[0m
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7m./scenario.sh up[27m./scenario.sh up
+[?2004l==> applying cluster environment (cluster-state/)
+limitrange/debug-lab-guardrails unchanged
+namespace/debug-lab unchanged
+==> installing the broken chart
+Release "debug-lab" has been upgraded. Happy Helming!
+NAME: debug-lab
+LAST DEPLOYED: Sat Dec  5 13:57:02 2026
+NAMESPACE: debug-lab
+STATUS: deployed
+REVISION: 3
+TEST SUITE: None
+NOTES:
+debug-lab installed into namespace debug-lab.
+
+Goal state:
+  * migrate Job: Completed
+  * backend, gateway, worker, reporter, metrics: all pods Running and 1/1 Ready
+  * gateway /status reports {"self":"ok","backend":"ok",...}
+
+Check your progress at any time:
+  ./scenario.sh verify
+
+Lab is (partially) installed. Investigate with kubectl, fix the chart,
+re-run './scenario.sh up' to apply your fixes, and './scenario.sh verify'
+to check progress.
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mkubectl -n debug-lab get pods[27mkubectl -n debug-lab get pods
+[?2004lNAME                        READY   STATUS                       RESTARTS      AGE
+backend-565ccb9466-vjkdd    0/1     Running                      0             51s
+backend-794fdd8bbd-tjpf9    0/1     CreateContainerConfigError   0             76m
+gateway-5c9dd78594-t9vsl    0/1     Running                      0             51s
+gateway-6ddf8cd98d-cgd7c    0/1     CreateContainerConfigError   0             76m
+metrics-95b697765-h24cm     0/1     CreateContainerConfigError   0             76m
+migrate-zd5sr               0/1     Completed                    0             50s
+reporter-86d6b886f5-s9bxg   0/1     Running                      0             51s
+reporter-969499965-jmv4c    0/1     CreateContainerConfigError   0             76m
+worker-5466b784f4-2wmhg     0/1     CrashLoopBackOff             2 (17s ago)   51s
+worker-c74cb95bd-vt56n      0/1     CreateContainerConfigError   0             76m
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mkubectl -n debug-lab get events --sort-by=.lastTimestamp | tail -20[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ckubectl -n debug-lab get events --sort-by=.lastTimestamp | tail -20
+[?2004l58s         Normal    Created             pod/migrate-zd5sr                Created container migrate
+58s         Normal    Pulled              pod/reporter-86d6b886f5-s9bxg    Container image "docker.io/ebinterview/eb-debug-app:1.0.1" already present on machine
+56s         Normal    Started             pod/reporter-86d6b886f5-s9bxg    Started container reporter
+56s         Normal    Started             pod/gateway-5c9dd78594-t9vsl     Started container gateway
+56s         Normal    Started             pod/migrate-zd5sr                Started container migrate
+56s         Normal    Started             pod/backend-565ccb9466-vjkdd     Started container backend
+49s         Normal    Completed           job/migrate                      Job completed
+32upgraded. Happy Helming!
+NAME: debug-lab
+LAST DEPLOYED: Sat Dec  5 13:57:02 2026
+NAMESPACE: debug-lab
+STATUS: deployed
+REVISION: 3
+TEST SUITE: None
+NOTES:
+debug-lab installed into namespace debug-lab.
+
+Goal state:
+  * migrate Job: Completed
+  * backend, gateway, worker, reporter, metrics: all pods Running and 1/1 Ready
+  * gateway /status reports {"self":"ok","backend":"ok",...}
+
+Check your progress at any time:
+  ./scenario.sh verify
+
+Lab is (partially) installed. Investigate with kubectl, fix the chart,
+re-run './scenario.sh up' to apply your fixes, and './scenario.sh verify'
+to check progress.
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mkubectl -n debug-lab get pods[27mkubectl -n debug-lab get pods
+[?2004lNAME                        READY   STATUS                       RESTARTS      AGE
+backend-565ccb9466-vjkdd    0/1     Running                      0             51s
+backend-794fdd8bbd-tjpf9    0/1     CreateContainerConfigError   0             76m
+gateway-5c9dd78594-t9vsl    0/1     Running                      0             51s
+gateway-6ddf8cd98d-cgd7c    0/1     CreateContainerConfigError   0             76m
+metrics-95b697765-h24cm     0/1     CreateContainerConfigError   0             76m
+migrate-zd5sr               0/1     Completed                    0             50s
+reporter-86d6b886f5-s9bxg   0/1     Running                      0             51s
+reporter-969499965-jmv4c    0/1     CreateContainerConfigError   0             76m
+worker-5466b784f4-2wmhg     0/1     CrashLoopBackOff             2 (17s ago)   51s
+worker-c74cb95bd-vt56n      0/1     CreateContainerConfigError   0             76m
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mkubectl -n debug-lab get events --sort-by=.lastTimestamp | tail -20[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ckubectl -n debug-lab get events --sort-by=.lastTimestamp | tail -20
+[?2004l58s         Normal    Created             pod/migrate-zd5sr                Created container migrate
+58s         Normal    Pulled              pod/reporter-86d6b886f5-s9bxg    Container image "docker.io/ebinterview/eb-debug-app:1.0.1" already present on machine
+56s         Normal    Started             pod/reporter-86d6b886f5-s9bxg    Started container reporter
+56s         Normal    Started             pod/gateway-5c9dd78594-t9vsl     Started container gateway
+56s         Normal    Started             pod/migrate-zd5sr                Started container migrate
+56s         Normal    Started             pod/backend-565ccb9466-vjkdd     Started container backend
+49s         Normal    Completed           job/migrate                      Job completed
+32s         Normal    Pulled              pod/backend-794fdd8bbd-tjpf9     Container image "docker.io/ebinterview/eb-debug-app:1.0.1" already present on machine
+29s         Normal    Pulled              pod/worker-c74cb95bd-vt56n       Container image "docker.io/ebinterview/eb-debug-app:1.0.1" already present on machine
+28s         Normal    Pulled              pod/metrics-95b697765-h24cm      Container image "docker.io/ebinterview/eb-debug-app:1.0.1" already present on machine
+24s         Normal    Pulled              pod/gateway-6ddf8cd98d-cgd7c     Container image "docker.io/ebinterview/eb-debug-app:1.0.1" already present on machine
+24s         Warning   FailedCreate        replicaset/metrics-6cd9c5666c    (combined from similar events): Error creating: pods "metrics-6cd9c5666c-85x8r" is forbidden: maximum cpu usage per Container is 1, but limit is 4
+23s         Normal    Pulled              pod/reporter-969499965-jmv4c     Container image "docker.io/ebinterview/eb-debug-app:1.0.1" alreadyC[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ckubectl -n debug-lab get events --sort-by=.lastTimestamp | tail -20
+[?2004l58s         Normal    Created             pod/migrate-zd5sr                Created container migrate
+58s         Normal    Pulled              pod/reporter-86d6b886f5-s9bxg    Container image "docker.io/ebinterview/eb-debug-app:1.0.1" already present on machine
+56s         Normal    Started             pod/reporter-86d6b886f5-s9bxg    Started container reporter
+56s         Normal    Started             pod/gateway-5c9dd78594-t9vsl     Started container gateway
+56s         Normal    Started             pod/migrate-zd5sr                Started container migrate
+56s         Normal    Started             pod/backend-565ccb9466-vjkdd     Started container backend
+49s         Normal    Completed           job/migrate                      Job completed
+32s         Normal    Pulled              pod/backend-794fdd8bbd-tjpf9     Container image "docker.io/ebinterview/eb-debug-app:1.0.1" already present on machine
+29s         Normal    Pulled              pod/worker-c74cb95bd-vt56n       Container image "docker.io/ebinterview/eb-debug-app:1.0.1" already present on machine
+28s         Normal    Pulled              pod/metrics-95b697765-h24cm      Container image "docker.io/ebinterview/eb-debug-app:1.0.1" already present on machine
+24s         Normal    Pulled              pod/gateway-6ddf8cd98d-cgd7c     Container image "docker.io/ebinterview/eb-debug-app:1.0.1" already present on machine
+24s         Warning   FailedCreate        replicaset/metrics-6cd9c5666c    (combined from similar events): Error creating: pods "metrics-6cd9c5666c-85x8r" is forbidden: maximum cpu usage per Container is 1, but limit is 4
+23s         Normal    Pulled              pod/reporter-969499965-jmv4c     Container image "docker.io/ebinterview/eb-debug-app:1.0.1" already present on machine
+7s          Normal    Pulled              pod/worker-5466b784f4-2wmhg      Container image "docker.io/ebinterview/eb-debug-app:1.0.1" already present on machine
+7s          Normal    Created             pod/worker-5466b784f4-2wmhg      Created container worker
+4s          Warning   Unhealthy           pod/backend-565ccb9466-vjkdd     Readiness probe failed: Get "http://10.244.0.20:8080/healthz": dial tcp 10.244.0.20:8080: connect: connection refused
+4s          Warning   Unhealthy           pod/reporter-86d6b886f5-s9bxg    Readiness probe failed: Get "http://10.244.0.18:8080/healthz": dial tcp 10.244.0.18:8080: connect: connection refused
+4s          Warning   Unhealthy           pod/gateway-5c9dd78594-t9vsl     Readiness probe failed: Get "http://10.244.0.17:8080/healthz": dial tcp 10.244.0.17:8080: connect: connection refused
+3s          Normal    Started             pod/worker-5466b784f4-2wmhg      Started container worker
+0s          Warning   BackOff             pod/worker-5466b784f4-2wmhg      Back-off restarting failed container worker in pod worker-5466b784f4-2wmhg_debug-lab(b9eaf9fb-2b17-47ef-b4b4-82a737148ac7)
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7m./scenario.sh verify[27m./scenario.sh verify
+[?2004l==> verifying goal state in namespace debug-lab
+  [32mPASS[0m  migrate Job completed
+  [31mFAIL[0m  deployment backend: 0/1 ready
+  [31mFAIL[0m  deployment gateway: 0/1 ready
+  [31mFAIL[0m  deployment worker: 0/1 ready
+  [31mFAIL[0m  deployment reporter: 0/1 ready
+  [31mFAIL[0m  deployment metrics: 0/1 ready
+  [31mFAIL[0m  1 pod(s) in CrashLoopBackOff
+  [31mFAIL[0m  ServiceAccount debug-lab/reporter cannot list pods
+  [31mFAIL[0m  backend does not answer on http://backend:8080/healthz
+  [31mFAIL[0m  gateway /status does not report backend=ok
+  [31mFAIL[0m  reporter /report does not return a pod count
+
+[31m10 check(s) failing[0m, 1 passing. Keep digging — every failure is a symptom.
+[?2004h]0;ubuntu@DESKTOP-Ps         Normal    Pulled              pod/backend-794fdd8bbd-tjpf9     Container image "docker.io/ebinterview/eb-debug-app:1.0.1" already present on machine
+29s         Normal    Pulled              pod/worker-c74cb95bd-vt56n       Container image "docker.io/ebinterview/eb-debug-app:1.0.1" already present on machine
+28s         Normal    Pulled              pod/metrics-95b697765-h24cm      Container image "docker.io/ebinterview/eb-debug-app:1.0.1" already present on machine
+24s         Normal    Pulled              pod/gateway-6ddf8cd98d-cgd7c     Container image "docker.io/ebinterview/eb-debug-app:1.0.1" already present on machine
+24s         Warning   FailedCreate        replicaset/metrics-6cd9c5666c    (combined from similar events): Error creating: pods "metrics-6cd9c5666c-85x8r" is forbidden: maximum cpu usage per Container is 1, but limit is 4
+23s         Normal    Pulled              pod/reporter-969499965-jmv4c     Container image "docker.io/ebinterview/eb-debug-app:1.0.1" already present on machine
+7s          Normal    Pulled              pod/worker-5466b784f4-2wmhg      Container image "docker.io/ebinterview/eb-debug-app:1.0.1" already present on machine
+7s          Normal    Created             pod/worker-5466b784f4-2wmhg      Created container worker
+4s          Warning   Unhealthy           pod/backend-565ccb9466-vjkdd     Readiness probe failed: Get "http://10.244.0.20:8080/healthz": dial tcp 10.244.0.20:8080: connect: connection refused
+4s          Warning   Unhealthy           pod/reporter-86d6b886f5-s9bxg    Readiness probe failed: Get "http://10.244.0.18:8080/healthz": dial tcp 10.244.0.18:8080: connect: connection refused
+4s          Warning   Unhealthy           pod/gateway-5c9dd78594-t9vsl     Readiness probe failed: Get "http://10.244.0.17:8080/healthz": dial tcp 10.244.0.17:8080: connect: connection refused
+3s          Normal    Started             pod/worker-5466b784f4-2wmhg      Started container worker
+0s          Warning   BackOff             pod/worker-5466b784f4-2wmhg      Back-off restarting failed container worker in pod worker-5466b784f4-2wmhg_debug-lab(b9eaf9fb-2b17-47ef-b4b4-82a737148ac7)
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7m./scenario.sh verify[27m./scenario.sh verify
+[?2004l==> verifying goal state in namespace debug-lab
+  [32mPASS[0m  migrate Job completed
+  [31mFAIL[0m  deployment backend: 0/1 ready
+  [31mFAIL[0m  deployment gateway: 0/1 ready
+  [31mFAIL[0m  deployment worker: 0/1 ready
+  [31mFAIL[0m  deployment reporter: 0/1 ready
+  [31mFAIL[0m  deployment metrics: 0/1 ready
+  [31mFAIL[0m  1 pod(s) in CrashLoopBackOff
+  [31mFAIL[0m  ServiceAccount debug-lab/reporter cannot list pods
+  [31mFAIL[0m  backend does not answer on http://backend:8080/healthz
+  [31mFAIL[0m  gateway /status does not report backend=ok
+  [31mFAIL[0m  reporter /report does not return a pod count
+
+[31m10 check(s) failing[0m, 1 passing. Keep digging — every failure is a symptom.
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ ^C[?2004l[?2004h[?2004l
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ ^C[?2004l[?2004h[?2004l
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterp present on machine
+7s          Normal    Pulled              pod/worker-5466b784f4-2wmhg      Container image "docker.io/ebinterview/eb-debug-app:1.0.1" already present on machine
+7s          Normal    Created             pod/worker-5466b784f4-2wmhg      Created container worker
+4s          Warning   Unhealthy           pod/backend-565ccb9466-vjkdd     Readiness probe failed: Get "http://10.244.0.20:8080/healthz": dial tcp 10.244.0.20:8080: connect: connection refused
+4s          Warning   Unhealthy           pod/reporter-86d6b886f5-s9bxg    Readiness probe failed: Get "http://10.244.0.18:8080/healthz": dial tcp 10.244.0.18:8080: connect: connection refused
+4s          Warning   Unhealthy           pod/gateway-5c9dd78594-t9vsl     Readiness probe failed: Get "http://10.244.0.17:8080/healthz": dial tcp 10.244.0.17:8080: connect: connection refused
+3s          Normal    Started             pod/worker-5466b784f4-2wmhg      Started container worker
+0s          Warning   BackOff             pod/worker-5466b784f4-2wmhg      Back-off restarting failed container worker in pod worker-5466b784f4-2wmhg_debug-lab(b9eaf9fb-2b17-47ef-b4b4-82a737148ac7)
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7m./scenario.sh verify[27m./scenario.sh verify
+[?2004l==> verifying goal state in namespace debug-lab
+  [32mPASS[0m  migrate Job completed
+  [31mFAIL[0m  deployment backend: 0/1 ready
+  [31mFAIL[0m  deployment gateway: 0/1 ready
+  [31mFAIL[0m  deployment worker: 0/1 ready
+  [31mFAIL[0m  deployment reporter: 0/1 ready
+  [31mFAIL[0m  deployment metrics: 0/1 ready
+  [31mFAIL[0m  1 pod(s) in CrashLoopBackOff
+  [31mFAIL[0m  ServiceAccount debug-lab/reporter cannot list pods
+  [31mFAIL[0m  backend does not answer on http://backend:8080/healthz
+  [31mFAIL[0m  gateway /status does not report backend=ok
+  [31mFAIL[0m  reporter /report does not return a pod count
+
+[31m10 check(s) failing[0m, 1 passing. Keep digging — every failure is a symptom.
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ ^C[?2004l[?2004h[?2004l
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ ^C[?2004l[?2004h[?2004l
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mkubectl -n debug-lab logs deploy/worker[27mkubectl -n debug-lab logs deploy/worker
+[?2004lFound 2 pods, using pod/worker-5466b784f4-2wmhg
+2026/12/05 14:23:59 FATAL: worker could not initialise its cache: mkdir /var/cache/app: read-only file system — the process needs a writable directory at /var/cache/app (mount a volume there, or set CACHE_DIR)
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mkubectl -n debug-lab logs deploy/worker --previous[27mkubectl -n debug-lab logs deploy/worker --previou1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ ^C[?2004l[?2004h[?2004l
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ ^C[?2004l[?2004h[?2004l
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mkubectl -n debug-lab logs deploy/worker[27mkubectl -n debug-lab logs deploy/worker
+[?2004lFound 2 pods, using pod/worker-5466b784f4-2wmhg
+2026/12/05 14:23:59 FATAL: worker could not initialise its cache: mkdir /var/cache/app: read-only file system — the process needs a writable directory at /var/cache/app (mount a volume there, or set CACHE_DIR)
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mkubectl -n debug-lab logs deploy/worker --previous[27mkubectl -n debug-lab logs deploy/worker --previous
+[?2004lFound 2 pods, using pod/worker-5466b784f4-2wmhg
+2026/12/05 14:23:59 FATAL: worker could not initialise its cache: mkdir /var/cache/app: read-only file system — the process needs a writable directory at /var/cache/app (mount a volume there, or set CACHE_DIR)
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mkubectl -n debug-lab logs deploy/backend[27mkubectl -n debug-lab logs deploy/backend
+[?2004lFound 2 pods, using pod/backend-565ccb9466-vjkdd
+2026/12/05 13:57:18 eb-debug-app 2.0.0 starting: mode=api pod=backend-565ccb9466-vjkdd listening on :8081 (image default is 8081; set PORT to override)
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ kubectl -n debug-lab logs deploy/backend[K[K[K[K[K[K[Kgte[K[Kateway
+[?2004lFound 2 pods, using pod/gateway-5c9dd78594-t9vsl
+2026/12/05 13:57:18 eb-debug-app 2.0.0 starting: mode=gateway pod=gateway-5c9dd78594-t9vsl listening on :8081 (image default is 8081; set PORT to override)
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ kubectl -n debug-lab logs deploy/gateway[K[K[K[K[K[K[Kreportes[Ke[Kr
+[?2004lFound 2 pods, using pod/reporter-86d6b886f5-s9bxg
+2026/12/05 13:57:18 eb-debug-app 2.0.0 starting: mode=reporter pod=reporter-86d6b886f5-s9bxg listening on :8081 (image default is 8081; set PORT to override)
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mkubectl -n debug-lab get rolebinding reporter-read -o yaml[27mkubectl -n debug-lab get rolebinding reporter-read -o yaml
+[?2004lapiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  annotations:
+    meta.hrisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mkubectl -n debug-lab logs deploy/worker[27mkubectl -n debug-lab logs deploy/worker
+[?2004lFound 2 pods, using pod/worker-5466b784f4-2wmhg
+2026/12/05 14:23:59 FATAL: worker could not initialise its cache: mkdir /var/cache/app: read-only file system — the process needs a writable directory at /var/cache/app (mount a volume there, or set CACHE_DIR)
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mkubectl -n debug-lab logs deploy/worker --previous[27mkubectl -n debug-lab logs deploy/worker --previous
+[?2004lFound 2 pods, using pod/worker-5466b784f4-2wmhg
+2026/12/05 14:23:59 FATAL: worker could not initialise its cache: mkdir /var/cache/app: read-only file system — the process needs a writable directory at /var/cache/app (mount a volume there, or set CACHE_DIR)
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mkubectl -n debug-lab logs deploy/backend[27mkubectl -n debug-lab logs deploy/backend
+[?2004lFound 2 pods, using pod/backend-565ccb9466-vjkdd
+2026/12/05 13:57:18 eb-debug-app 2.0.0 starting: mode=api pod=backend-565ccb9466-vjkdd listening on :8081 (image default is 8081; set PORT to override)
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ kubectl -n debug-lab logs deploy/backend[K[K[K[K[K[K[Kgte[K[Kateway
+[?2004lFound 2 pods, using pod/gateway-5c9dd78594-t9vsl
+2026/12/05 13:57:18 eb-debug-app 2.0.0 starting: mode=gateway pod=gateway-5c9dd78594-t9vsl listening on :8081 (image default is 8081; set PORT to override)
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ kubectl -n debug-lab logs deploy/gateway[K[K[K[K[K[K[Kreportes[Ke[Kr
+[?2004lFound 2 pods, using pod/reporter-86d6b886f5-s9bxg
+2026/12/05 13:57:18 eb-debug-app 2.0.0 starting: mode=reporter pod=reporter-86d6b886f5-s9bxg listening on :8081 (image default is 8081; set PORT to override)
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mkubectl -n debug-lab get rolebinding reporter-read -o yaml[27mkubectl -n debug-lab get rolebinding reporter-read -o yaml
+[?2004lapiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  annotations:
+    meta.helm.sh/release-name: debug-lab
+    meta.helm.sh/release-namespace: debug-lab
+  creationTimestamp: "2026-12-05T12:41:37Z"
+  labels:
+    app: reporter
+    app.kubernetes.io/managed-by: Helm
+    app.kubernetes.io/part-of: eb-debug-lab
+    helm.sh/chart: debug-lab-2.0.0
+  name: reporter-read
+  namespace: debug-lab
+  resourceVersion: "1979"
+  uid: 96ec9dd3-0180-4f91-8810-385fdc83d05a
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: Role
+  name: reporter-read
+subjects:
+- kind: ServiceAccount
+  name: default
+  namespace: debug-lab
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mkubectl -n debug-lab get deploy reporter -o jsonpath='{.spec.template.spec.serviceAccountName}[27m[7m'[27m[A]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESs
+[?2004lFound 2 pods, using pod/worker-5466b784f4-2wmhg
+2026/12/05 14:23:59 FATAL: worker could not initialise its cache: mkdir /var/cache/app: read-only file system — the process needs a writable directory at /var/cache/app (mount a volume there, or set CACHE_DIR)
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mkubectl -n debug-lab logs deploy/backend[27mkubectl -n debug-lab logs deploy/backend
+[?2004lFound 2 pods, using pod/backend-565ccb9466-vjkdd
+2026/12/05 13:57:18 eb-debug-app 2.0.0 starting: mode=api pod=backend-565ccb9466-vjkdd listening on :8081 (image default is 8081; set PORT to override)
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ kubectl -n debug-lab logs deploy/backend[K[K[K[K[K[K[Kgte[K[Kateway
+[?2004lFound 2 pods, using pod/gateway-5c9dd78594-t9vsl
+2026/12/05 13:57:18 eb-debug-app 2.0.0 starting: mode=gateway pod=gateway-5c9dd78594-t9vsl listening on :8081 (image default is 8081; set PORT to override)
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ kubectl -n debug-lab logs deploy/gateway[K[K[K[K[K[K[Kreportes[Ke[Kr
+[?2004lFound 2 pods, using pod/reporter-86d6b886f5-s9bxg
+2026/12/05 13:57:18 eb-debug-app 2.0.0 starting: mode=reporter pod=reporter-86d6b886f5-s9bxg listening on :8081 (image default is 8081; set PORT to override)
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mkubectl -n debug-lab get rolebinding reporter-read -o yaml[27mkubectl -n debug-lab get rolebinding reporter-read -o yaml
+[?2004lapiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  annotations:
+    meta.helm.sh/release-name: debug-lab
+    meta.helm.sh/release-namespace: debug-lab
+  creationTimestamp: "2026-12-05T12:41:37Z"
+  labels:
+    app: reporter
+    app.kubernetes.io/managed-by: Helm
+    app.kubernetes.io/part-of: eb-debug-lab
+    helm.sh/chart: debug-lab-2.0.0
+  name: reporter-read
+  namespace: debug-lab
+  resourceVersion: "1979"
+  uid: 96ec9dd3-0180-4f91-8810-385fdc83d05a
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: Role
+  name: reporter-read
+subjects:
+- kind: ServiceAccount
+  name: default
+  namespace: debug-lab
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mkubectl -n debug-lab get deploy reporter -o jsonpath='{.spec.template.spec.serviceAccountName}[27m[7m'[27m[A]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ kubectl -n debug-lab get deploy reporter -o jsonpath='{.spec.template.spec.serviceAccountName}'
+[?2004lreporter[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mgit add -A && git commit -m "lab: fix migrate restartPolicy and numeric runAsUser"[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cgit add -A && git commit -m "lab: fix migrate restartPolicy and numeric runAsUser"
+[?2004lAuthor identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: empty ident namelm.sh/release-name: debug-lab
+    meta.helm.sh/release-namespace: debug-lab
+  creationTimestamp: "2026-12-05T12:41:37Z"
+  labels:
+    app: reporter
+    app.kubernetes.io/managed-by: Helm
+    app.kubernetes.io/part-of: eb-debug-lab
+    helm.sh/chart: debug-lab-2.0.0
+  name: reporter-read
+  namespace: debug-lab
+  resourceVersion: "1979"
+  uid: 96ec9dd3-0180-4f91-8810-385fdc83d05a
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: Role
+  name: reporter-read
+subjects:
+- kind: ServiceAccount
+  name: default
+  namespace: debug-lab
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mkubectl -n debug-lab get deploy reporter -o jsonpath='{.spec.template.spec.serviceAccountName}[27m[7m'[27m[A]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ kubectl -n debug-lab get deploy reporter -o jsonpath='{.spec.template.spec.serviceAccountName}'
+[?2004lreporter[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mgit add -A && git commit -m "lab: fix migrate restartPolicy and numeric runAsUser"[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cgit add -A && git commit -m "lab: fix migrate restartPolicy and numeric runAsUser"
+[?2004lAuthor identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: empty ident name (for <ubuntu@DESKTOP-P1DV17D.localdomain>) not allowed
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mgit config --global user.email "[27mgit config --global user.email "venkatdatla9@gmail.com"
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mgit config --global user.email "[27mgit config --global user.email "datla-24"
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ git config --global user.email "datla-24"[14@venkatdatla9@gmail.com[C[27@add -A && git commit -m "lab: fix migrate restartPolicy and numeric runAsUser[C
+[?2004lAuthor identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: empty ident name (for <datla-24>) not allowed
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ git add -A && git commit -m "lab: fix migrate restartPolicy and numeric runAsUser"[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[41Pconfig --global user.email "datla-24[C[1P[1P[1P[1P[1P[1@n[1@a[1@m[1@e
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ git config --global user.name "datla-24"[42@add -A && KTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ kubectl -n debug-lab get deploy reporter -o jsonpath='{.spec.template.spec.serviceAccountName}'
+[?2004lreporter[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mgit add -A && git commit -m "lab: fix migrate restartPolicy and numeric runAsUser"[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cgit add -A && git commit -m "lab: fix migrate restartPolicy and numeric runAsUser"
+[?2004lAuthor identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: empty ident name (for <ubuntu@DESKTOP-P1DV17D.localdomain>) not allowed
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mgit config --global user.email "[27mgit config --global user.email "venkatdatla9@gmail.com"
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ [7mgit config --global user.email "[27mgit config --global user.email "datla-24"
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ git config --global user.email "datla-24"[14@venkatdatla9@gmail.com[C[27@add -A && git commit -m "lab: fix migrate restartPolicy and numeric runAsUser[C
+[?2004lAuthor identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: empty ident name (for <datla-24>) not allowed
+[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ git add -A && git commit -m "lab: fix migrate restartPolicy and numeric runAsUser"[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[41Pconfig --global user.email "datla-24[C[1P[1P[1P[1P[1P[1@n[1@a[1@m[1@e
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ git config --global user.name "datla-24"[42@add -A && git commit -m "lab: fix migrate restartPolicy and numeric runAsUser[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[41Pconfig --global user.email "datla-24[C[14@venkatdatla9@gmail.com[C
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~/enterprisebot-devops-assignment/lab[01;32mubuntu@DESKTOP-P1DV17D[00m:[01;34m~/enterprisebot-devops-assignment/lab[00m$ 
+[?2004l[?2004h]0;ubuntu@DESKTOP-P1DV17D: ~
